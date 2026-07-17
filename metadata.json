@@ -1,0 +1,6 @@
+{
+  "name": "Ricky Productivity Suite",
+  "description": "A comprehensive developer and business productivity workspace including file organization, UMKM bookkeeping, Dimsum HPP calculator, AI generator, and other developer tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
